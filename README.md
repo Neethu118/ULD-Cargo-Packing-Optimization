@@ -144,7 +144,7 @@ To switch between cases, just change `INPUT_FILE` and re-run from Cell 2 onwards
 
 ### Running on your own data
 
-Format your data file the same way as the case files — see [`data/README.md`](data/README.md) for the exact format. Then replace `"case2.txt"` in Cell 2 with your filename.
+Format your data file the same way as the case files — see [`data/data_readme.md`](data/data_readme.md) for the exact format. Then replace `"case2.txt"` in Cell 2 with your filename.
 
 ---
 
@@ -172,9 +172,8 @@ PyTorch is a dependency of Stable Baselines 3 and will be installed automaticall
 ### Dataset
 
 The FedEx cargo dataset is publicly available:
-```
 https://github.com/ShubhamAggarwal6105/Fed-Ex-Mid/blob/main/input.txt
-```
+
 
 It specifies 6 ULDs of varying dimensions and weight limits, along with a pool of priority and economy packages each with defined dimensions, weight, type, and delay cost.
 
