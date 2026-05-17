@@ -44,7 +44,7 @@ Five cases of increasing scale (17 to 70 packages, 2–3 ULDs, K=40):
 - The hybrid matches CSP exactly — in Cases 1–4, CSP packs everything, leaving nothing for DQN; in Case 5, the residual packages cannot fit in remaining space regardless of strategy
 
 ![CSP packing visualization](assets/csp.gif)
-
+*Visualization of the CSP-based packing process for case2.*
 ---
 
 ## Repository Structure
@@ -202,21 +202,6 @@ It specifies 6 ULDs of varying dimensions and weight limits, along with a pool o
 
 ---
 
-## Citation
-
-If you use this code or findings in your work, please cite:
-
-```bibtex
-@article{saju2025uld,
-  title   = {ULD Cargo Packing Optimization: A Comparative Study of Constraint Satisfaction,
-             Deep Q-Networks, and Hybrid Approaches},
-  author  = {Saju, Nafsa and D, Neethu},
-  year    = {2026},
-  school  = {IISER Thiruvananthapuram}
-}
-```
-
----
 
 ## References
 
@@ -232,6 +217,7 @@ If you use this code or findings in your work, please cite:
 ## Authors
 
 **Neethu D** · School of Data Science, IISER Thiruvananthapuram · [neethu23@iisertvm.ac.in](mailto:neethu23@iisertvm.ac.in)
+
 **Nafsa Saju** · School of Mathematics, IISER Thiruvananthapuram · [nafsa23@iisertvm.ac.in](mailto:nafsa23@iisertvm.ac.in)
 
 
