@@ -1,0 +1,8 @@
+stable-baselines3
+gymnasium
+plotly
+torch
+numpy
+matplotlib
+imageio
+pandas
