@@ -108,7 +108,7 @@ Subject to **18 constraints** covering:
 ### CSP Solver
 - Formulated as a CSP triplet `(X, D, C)` where each variable represents a package placement
 - **Variable ordering:** Priority packages first (fail-first principle), then economy — both sorted by decreasing volume
-- **Candidate positions:** Generated via the [Extreme Point heuristic (Crainic et al., 2008)](https://pubsonline.informs.org/doi/10.1287/ijoc.1070.0247), which maintains a finite set of geometrically valid insertion points
+- **Candidate positions:** Generated via the Extreme Point heuristic (Crainic et al., 2008), which maintains a finite set of geometrically valid insertion points
 - **Anytime behavior:** Returns the best feasible solution found within a 120-second time limit
 
 ### DQN Agent
